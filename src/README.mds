@@ -1,41 +1,107 @@
-doc "Awesome Name" {
+doc "Awesome Norway Travel" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
+    custom("Awesome Travel", "https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg", "https://github.com/awelist/awesome-travel"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources for traveling in Norway, covering official tourism boards, scenic railway routes, coastal ferries, fjords, and outdoor safety networks.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | Norway is a dramatic Nordic destination renowned for its deep glacial fjords, towering mountain ranges, Arctic wilderness, and midnight sun or northern lights phenomena. This list is intended for outdoor explorers, alpine hikers, coastal cruise travelers, and nature enthusiasts.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Official & Planning" {
+    | Essential official government entry portals, tourism boards, visa requirements, and weather tracking.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [Visit Norway (Official Tourism Portal)](https://www.visitnorway.com/) - Official national tourist board portal featuring fjord itineraries, seasonal guides, and travel planning tools.
+    | - [Norwegian Directorate of Immigration (UDI)](https://www.udi.no/en/) - Official government portal for Schengen visa entry rules, passport requirements, and visitor regulations.
+    | - [Met.no (Norwegian Meteorological Institute)](https://www.yr.no/) - Official national weather service and forecasting platform providing precise meteorological data and aurora tracking.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Transportation & Ferries" {
+    | Navigating scenic railways, coastal express ships, car ferries, and domestic air travel.
+    |
+    | - [Vy (Norwegian Railways)](https://www.vy.no/en) - Official national railway operator managing intercity trains and iconic scenic routes like the Bergen Line.
+    | - [Hurtigruten Coastal Express](https://www.hurtigruten.com/) - Legendary coastal voyage and passenger line operating historic routes along the Norwegian fjord coastline.
+    | - [Havila Voyages](https://www.havilavoyages.com/) - Coastal passenger shipping line offering eco-conscious travel along the Norwegian fjord route from Bergen to Kirkenes.
+    | - [Entur National Journey Planner](https://entur.no/) - Comprehensive multimodal public transport planner combining all trains, buses, ferries, and local transit across Norway.
+    | - [Widerøe Airlines](https://www.wideroe.no/en) - Regional airline operating the largest domestic network linking small coastal airports and northern communities.
+  }
+
+  section "Destinations & Regions" {
+    section "Oslo & Eastern Norway" {
+      | - [Visit Oslo (Official City Portal)](https://www.visitoslo.com/) - Official municipal visitor guide for exploring the Munch Museum, Oslo Opera House, fjord islands, and public transit.
+      | - [Flåm Railway Official Site](https://www.visitflam.com/) - Visitor portal for booking the world-renowned steep railway journey descending from Myrdal to the Aurlandsfjord.
+    }
+
+    section "Bergen & Fjord Norway" {
+      | - [Visit Bergen](https://en.visitbergen.com/) - Official visitor guide for the historic Bryggen wharf, funicular railways, and gateway to the Hardangerfjord and Sognefjord.
+      | - [Geirangerfjord Official Portal](https://www.fjordnorway.com/en/destinations/geirangerfjord) - Travel resources for exploring the UNESCO-listed dramatic deep-water fjord and waterfall viewpoints.
+    }
+
+    section "Trondheim & Central Norway" {
+      | - [Visit Trondheim](https://www.visittrondheim.no/en/) - Official tourist guide for Nidaros Cathedral, historic timber wharves, and culinary experiences in Central Norway.
+    }
+
+    section "Lofoten & Northern Norway" {
+      | - [Visit Lofoten](https://www.lofoten.info/) - Regional tourism hub for dramatic mountain peaks, fishing villages, surfing beaches, and midnight sun / northern lights viewing.
+      | - [Visit Tromsø (Arctic Capital)](https://www.visittromso.no/) - Official visitor portal for Arctic expeditions, whale watching, dog sledding, and aurora borealis tours.
     }
   }
 
+  section "Outdoor & Allemannsretten" {
+    | Resources for exploring Norway's protected wilderness, hiking trails, and traditional right to roam.
+    |
+    | - [The Right to Roam (Allemannsretten - Miljødirektoratet)](https://www.miljodirektoratet.no/) - Official government guide explaining public access rights for hiking, camping, and foraging in Norwegian nature.
+    | - [DNT (Norwegian Trekking Association)](https://www.dnt.no/en/) - National association managing a vast network of marked hiking trails and backcountry mountain cabins across Norway.
+  }
+
+  section "Safety & Emergency Services" {
+    | Practical advice on emergency hotlines, mountain rescue, and road safety conditions.
+    |
+    | - [Norwegian Red Cross Hjelp Korps](https://www.rodekors.no/) - Volunteer mountain rescue service providing emergency assistance in remote wilderness and alpine regions.
+    | - [Statens Vegvesen (Norwegian Public Roads Administration)](https://www.vegvesen.no/en/) - Official portal for live road conditions, mountain pass closures, and scenic tourist route maps.
+    | - [Emergency Numbers (Police 112 / Ambulance 113 / Fire 110)](https://www.politiet.no/) - Direct national emergency dispatch numbers operational across all municipalities.
+  }
+
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [awesome-travel](https://github.com/awelist/awesome-travel)
+    | - [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
+    | - [awesome-australia-travel](https://github.com/awelist/awesome-australia-travel)
+    | - [awesome-brazil-travel](https://github.com/awelist/awesome-brazil-travel)
+    | - [awesome-chile-travel](https://github.com/awelist/awesome-chile-travel)
+    | - [awesome-china-travel](https://github.com/awelist/awesome-china-travel)
+    | - [awesome-costa-rica-travel](https://github.com/awelist/awesome-costa-rica-travel)
+    | - [awesome-croatia-travel](https://github.com/awelist/awesome-croatia-travel)
+    | - [awesome-czech-republic-travel](https://github.com/awelist/awesome-czech-republic-travel)
+    | - [awesome-denmark-travel](https://github.com/awelist/awesome-denmark-travel)
+    | - [awesome-egypt-travel](https://github.com/awelist/awesome-egypt-travel)
+    | - [awesome-finland-travel](https://github.com/awelist/awesome-finland-travel)
+    | - [awesome-france-travel](https://github.com/awelist/awesome-france-travel)
+    | - [awesome-germany-travel](https://github.com/awelist/awesome-germany-travel)
+    | - [awesome-greece-travel](https://github.com/awelist/awesome-greece-travel)
+    | - [awesome-hungary-travel](https://github.com/awelist/awesome-hungary-travel)
+    | - [awesome-iceland-travel](https://github.com/awelist/awesome-iceland-travel)
+    | - [awesome-india-travel](https://github.com/awelist/awesome-india-travel)
+    | - [awesome-indonesia-travel](https://github.com/awelist/awesome-indonesia-travel)
+    | - [awesome-ireland-travel](https://github.com/awelist/awesome-ireland-travel)
+    | - [awesome-italy-travel](https://github.com/awelist/awesome-italy-travel)
+    | - [awesome-japan-travel](https://github.com/awelist/awesome-japan-travel)
+    | - [awesome-kenya-travel](https://github.com/awelist/awesome-kenya-travel)
+    | - [awesome-malaysia-travel](https://github.com/awelist/awesome-malaysia-travel)
+    | - [awesome-mexico-travel](https://github.com/awelist/awesome-mexico-travel)
+    | - [awesome-morocco-travel](https://github.com/awelist/awesome-morocco-travel)
+    | - [awesome-netherlands-travel](https://github.com/awelist/awesome-netherlands-travel)
+    | - [awesome-new-zealand-travel](https://github.com/awelist/awesome-new-zealand-travel)
+    | - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
+    | - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
   }
 
   section "Contribute" {
@@ -46,16 +112,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
